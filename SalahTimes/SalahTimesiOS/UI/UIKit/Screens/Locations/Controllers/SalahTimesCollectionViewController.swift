@@ -181,7 +181,7 @@ private extension SalahTimesCollectionViewController {
         let groupSize = NSCollectionLayoutSize(widthDimension: .fractionalWidth(1), heightDimension: .estimated(1))
         
         let item = NSCollectionLayoutItem(layoutSize: itemSize)
-        item.contentInsets = .init(top: 0, leading: 0, bottom: 0, trailing: 6)
+        item.contentInsets = .init(top: 0, leading: 0, bottom: 0, trailing: 0)
         
         let group = NSCollectionLayoutGroup.vertical(layoutSize: groupSize, subitems: [item])
         let section = NSCollectionLayoutSection(group: group)
@@ -260,6 +260,7 @@ private extension UICollectionViewListCell {
         content.prefersSideBySideTextAndSecondaryText = true
         content.image = UIImage(systemName: viewModel.imageName)
         content.imageProperties.tintColor = .systemOrange
+        content.directionalLayoutMargins = .init(top: 0, leading: 16, bottom: 0, trailing: 16)
         
         contentConfiguration = content
     }
